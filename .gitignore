@@ -1,0 +1,19 @@
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dépendances et temporaires
+node_modules/
+*.log
+*.tmp
